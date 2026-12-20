@@ -13,7 +13,7 @@ This is a fully authored developer API reference for a fictional enterprise paym
 
 **Documentation style:** Developer API reference (Stripe / Plaid-inspired HTML structure)
 **Audience:** Integration developers, core banking engineers, fintech teams
-**Companion project:** [PayPlus Admin Guide](../payplus-admin-guide/) — the system administration documentation for the same platform
+**Companion project:** [PayPlus Admin Guide](https://sulagnasasmal.github.io/payplus-admin-guide/) — the system administration documentation for the same platform
 
 ---
 
